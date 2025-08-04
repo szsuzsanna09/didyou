@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Learning Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="game-header">
+    <h1 class="game-title">Did you know that...?</h1>
+  </header>
+
+  <div class="game-container">
+    <div class="score-timer">
+      <div>Score: <span id="score">0</span></div>
+      <div>Time: <span id="time">30</span>s</div>
+      <div id="feedback" class="feedback"></div>
+    </div>
+
+    <div id="question-box" class="question-box"></div>
+
+    <div class="button-group">
+      <button class="btn" id="backBtn">Back</button>
+      <button class="btn" id="submitBtn">Submit</button>
+      <button class="btn" id="nextBtn">Next</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

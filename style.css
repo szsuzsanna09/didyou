@@ -1,0 +1,125 @@
+.game-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.game-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #001f44;
+  margin: 0;
+}
+
+.cefr-level {
+  font-size: 1.1rem;
+  color: #37474f;
+  margin-top: 5px;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #e3f2fd, #ffffff);
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+.game-container {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 30px;
+  max-width: 700px;
+  margin: auto;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.score-timer {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1a237e;
+}
+
+.question-box {
+  margin-bottom: 30px;
+  font-size: 1.2rem;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  margin-top: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+label {
+  display: block;
+  margin: 10px 0;
+  cursor: pointer;
+}
+
+.btn {
+  padding: 10px 20px;
+  margin: 5px;
+  background: #001f44;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn:hover:not(:disabled) {
+  background: #1565c0;
+}
+
+.btn:disabled {
+  background: #b0bec5;
+  cursor: not-allowed;
+}
+
+.button-group {
+  text-align: center;
+}
+
+audio {
+  margin-top: 10px;
+  width: 100%;
+}
+.feedback {
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  padding: 10px;
+  border-radius: 5px;
+  display: none;
+}
+
+.feedback.correct {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+  border: 1px solid #2e7d32;
+}
+
+.feedback.wrong {
+  background-color: #ffebee;
+  color: #c62828;
+  border: 1px solid #c62828;
+}
+
+#question-box label {
+  display: block;      /* keep options stacked */
+  margin-bottom: 4px;  /* reduce space between options */
+  font-size: 20px;     /* optional: smaller font if you want */
+}
+
+#question-box input[type="radio"],
+#question-box input[type="checkbox"] {
+  margin-right: 6px;   /* small space between checkbox/radio and text */
+}
